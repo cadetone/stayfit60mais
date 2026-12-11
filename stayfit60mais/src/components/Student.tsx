@@ -73,6 +73,12 @@ export default function Student({ db, user, onComplete, onOpenProgram }: Props) 
       <div className="hero">
         <h1>Olá, {user.name.split(' ')[0]} 👋</h1>
         <p>Vamos treinar hoje? Escolha uma aula abaixo ou continue de onde parou.</p>
+        <img
+          src="/hero.svg"
+          className="hero-img"
+          alt="Ilustração de três pessoas com mais de 60 anos treinando em casa: uma sentada em uma cadeira, uma levantando halteres azuis e uma usando faixa elástica azul"
+          onError={(e) => { e.currentTarget.style.display = 'none' }}
+        />
       </div>
 
       <SafetyWarning />

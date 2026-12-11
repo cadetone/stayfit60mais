@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Três pessoas com mais de 60 anos treinando em casa</title>
+  <desc id="heroDesc">Uma pessoa sentada em uma cadeira fazendo exercício, uma pessoa em pé levantando halteres azuis e uma pessoa em pé usando uma faixa elástica azul.</desc>
+  <!-- Fundo branco, com formas azuis suaves -->
+  <rect width="1200" height="600" fill="#ffffff"/>
+  <circle cx="1050" cy="90" r="70" fill="#dbeafe"/>
+  <circle cx="110" cy="70" r="46" fill="#dbeafe"/>
+  <circle cx="600" cy="520" r="180" fill="#dbeafe" opacity="0.55"/>
+  <rect x="60" y="500" width="1080" height="10" rx="5" fill="#0b4fd6"/>
+  <!-- Chão -->
+  <ellipse cx="600" cy="512" rx="520" ry="18" fill="#0a0a0a" opacity="0.08"/>
+
+  <!-- Pessoa 1: sentada na cadeira, à esquerda -->
+  <g stroke="#0a0a0a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- cadeira -->
+    <path d="M150 500 L150 360 L250 360" fill="none"/>
+    <path d="M150 430 L250 430" fill="none"/>
+    <path d="M250 360 L250 500" fill="none"/>
+    <rect x="150" y="352" width="110" height="16" rx="8" fill="#0b4fd6" stroke="none"/>
+    <!-- corpo sentado -->
+    <path d="M205 350 L205 250" fill="none"/>
+    <circle cx="205" cy="205" r="38" fill="#ffffff"/>
+    <path d="M168 190 q10 -18 37 -15" fill="none" stroke-width="5"/>
+    <!-- pernas -->
+    <path d="M205 350 L275 350 L275 470" fill="none"/>
+    <path d="M205 350 L185 350 L185 470" fill="none"/>
+    <!-- braços estendidos para a frente -->
+    <path d="M205 270 L290 240" fill="none"/>
+    <path d="M205 285 L285 270" fill="none"/>
+    <!-- halter pequeno azul na mão -->
+    <rect x="285" y="222" width="34" height="14" rx="7" fill="#0b4fd6" stroke="none"/>
+  </g>
+  <circle cx="205" cy="205" r="38" fill="#ffffff" stroke="#0a0a0a" stroke-width="7"/>
+  <path d="M178 192 q14 -22 42 -14" fill="none" stroke="#0a0a0a" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Pessoa 2: em pé, levantando halteres, no centro -->
+  <g stroke="#0a0a0a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="600" cy="180" r="42" fill="#ffffff"/>
+    <path d="M600 225 L600 380" fill="none"/>
+    <!-- braços levantados com halteres -->
+    <path d="M600 250 L510 170" fill="none"/>
+    <path d="M600 250 L690 170" fill="none"/>
+    <!-- pernas -->
+    <path d="M600 380 L545 500" fill="none"/>
+    <path d="M600 380 L655 500" fill="none"/>
+  </g>
+  <!-- camiseta azul -->
+  <path d="M568 240 L632 240 L640 330 L560 330 Z" fill="#0b4fd6" stroke="#0a0a0a" stroke-width="7" stroke-linejoin="round"/>
+  <!-- halteres azuis -->
+  <g fill="#0b4fd6" stroke="#0a0a0a" stroke-width="6">
+    <rect x="472" y="138" width="18" height="56" rx="9" transform="rotate(-38 481 166)"/>
+    <rect x="498" y="150" width="18" height="56" rx="9" transform="rotate(-38 507 178)"/>
+    <rect x="684" y="150" width="18" height="56" rx="9" transform="rotate(38 693 178)"/>
+    <rect x="710" y="138" width="18" height="56" rx="9" transform="rotate(38 719 166)"/>
+  </g>
+
+  <!-- Pessoa 3: em pé com faixa elástica, à direita -->
+  <g stroke="#0a0a0a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="960" cy="185" r="40" fill="#ffffff"/>
+    <path d="M960 228 L960 385" fill="none"/>
+    <!-- braços segurando a faixa -->
+    <path d="M960 255 L890 300" fill="none"/>
+    <path d="M960 255 L1030 300" fill="none"/>
+    <!-- pernas -->
+    <path d="M960 385 L910 500" fill="none"/>
+    <path d="M960 385 L1010 500" fill="none"/>
+  </g>
+  <!-- faixa elástica azul -->
+  <path d="M885 310 Q960 380 1035 310" fill="none" stroke="#0b4fd6" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="885" cy="310" r="10" fill="#0b4fd6" stroke="#0a0a0a" stroke-width="5"/>
+  <circle cx="1035" cy="310" r="10" fill="#0b4fd6" stroke="#0a0a0a" stroke-width="5"/>
+  <!-- camiseta branca com detalhe azul -->
+  <path d="M932 242 L988 242 L994 330 L926 330 Z" fill="#ffffff" stroke="#0a0a0a" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M932 300 L994 300" stroke="#0b4fd6" stroke-width="10"/>
+</svg>

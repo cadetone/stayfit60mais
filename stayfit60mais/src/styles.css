@@ -72,6 +72,7 @@ p { margin: 8px 0; }
 
 .card { background: var(--card); border: 2px solid var(--border); border-radius: var(--radius); padding: 18px; margin: 14px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
 .hero { background: var(--blue); color: #fff; border-radius: var(--radius); padding: 24px 20px; margin: 14px 0; }
+.hero-img { display: block; width: 100%; max-width: 560px; height: auto; margin: 18px auto 0; border-radius: 12px; background: #fff; }
 .hero h1 { color: #fff; margin-top: 0; }
 .hero p { color: #e8efff; }
 .hero .btn { background: #fff; color: var(--blue-dark); }

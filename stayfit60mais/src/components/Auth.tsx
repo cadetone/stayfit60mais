@@ -91,6 +91,12 @@ export default function Auth({ db, onLogin, onRegister }: Props) {
           Aulas em vídeo para pessoas com mais de 60 anos: força, equilíbrio,
           flexibilidade e mobilidade, com acompanhamento do professor.
         </p>
+        <img
+          src="/hero.svg"
+          className="hero-img"
+          alt="Ilustração de três pessoas com mais de 60 anos treinando em casa: uma sentada em uma cadeira, uma levantando halteres azuis e uma usando faixa elástica azul"
+          onError={(e) => { e.currentTarget.style.display = 'none' }}
+        />
       </div>
 
       <SafetyWarning />
