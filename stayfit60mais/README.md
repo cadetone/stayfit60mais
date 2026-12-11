@@ -34,7 +34,25 @@ contraste.
 | Conta | Papel | Acesso |
 | --- | --- | --- |
 | `admin@admin.com` | Administrador | Vê os dois lados: aluno e professor. Use a senha que você criou para essa conta no Muse. O papel de administrador é garantido pelo e-mail, mesmo que a conta seja recriada. |
+| `demo@stayfit60.com` / `demo123` | Aluno demonstração | Vê tudo do aluno: Minhas aulas, Programa, meta semanal e planos — sem área do professor. Já vem com 4 aulas de exemplo (uma por categoria), programa de segunda a sexta e 60 minutos de progresso nesta semana. Na tela de login há o botão **Entrar na demonstração**, que entra direto, sem digitar a senha. |
 | `treino@treino.com` / `treino123` | Treino | Vê **somente** a tela de treino — sem menu, sem Programa, sem planos e sem área do professor. |
+
+As contas de demonstração são criadas automaticamente na primeira abertura
+do app (e em qualquer abertura, se ainda não existirem) — sem duplicar nada
+ao abrir de novo.
+
+## Imagens da marca
+
+As imagens do app são recortes da colagem StayFit60+ enviada pelo Carlos,
+em `public/marca-*.webp` (casal no fim do login, senhora com halteres na tela
+inicial, bloco "Treino Funcional · Aulas Online · Mais Saúde" no fim da aula,
+"Seu bem-estar em primeiro lugar" na Assinatura, selo "60+ em movimento" no
+Programa e "Movimente-se em qualquer lugar!" quando o programa ainda não foi
+montado), e a logo transparente em `public/logo-stayfit60.png` (tema claro) e
+`public/logo-stayfit60-dark.png` (tema escuro, marinho em branco) no cabeçalho.
+Para trocar uma peça, basta substituir o arquivo correspondente em `public/` —
+não é preciso mexer no código. A faixa da senhora com halteres tem no máximo
+560px e a imagem da Assinatura, no máximo 420px, para não esticar.
 
 ## Como rodar
 

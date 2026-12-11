@@ -134,7 +134,7 @@ export default function App() {
     return (
       <div className="app">
         <header className="topbar">
-          <div className="brand">StayFit60+<small>Treino funcional para 60+</small></div>
+          <div className="brand"><img src="/logo-stayfit60.png" className="brand-logo brand-logo--light" alt="StayFit60+ — Mais movimento. Mais vida." /><img src="/logo-stayfit60-dark.png" className="brand-logo brand-logo--dark" alt="" aria-hidden="true" /><small>Treino funcional para 60+</small></div>
           <Controls theme={theme} onToggleTheme={() => setTheme(theme === 'light' ? 'dark' : 'light')} fontLevel={fontLevel} onFontChange={setFontLevel} />
         </header>
         <Auth db={db} onLogin={login} onRegister={register} />
@@ -146,7 +146,7 @@ export default function App() {
     return (
       <div className="app app--treino">
         <header className="topbar">
-          <div className="brand">StayFit60+<small>Treino funcional para 60+</small></div>
+          <div className="brand"><img src="/logo-stayfit60.png" className="brand-logo brand-logo--light" alt="StayFit60+ — Mais movimento. Mais vida." /><img src="/logo-stayfit60-dark.png" className="brand-logo brand-logo--dark" alt="" aria-hidden="true" /><small>Treino funcional para 60+</small></div>
           <Controls theme={theme} onToggleTheme={() => setTheme(theme === 'light' ? 'dark' : 'light')} fontLevel={fontLevel} onFontChange={setFontLevel} />
         </header>
         <div className="row space">
@@ -161,7 +161,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="topbar">
-        <div className="brand">StayFit60+<small>Treino funcional para 60+</small></div>
+        <div className="brand"><img src="/logo-stayfit60.png" className="brand-logo brand-logo--light" alt="StayFit60+ — Mais movimento. Mais vida." /><img src="/logo-stayfit60-dark.png" className="brand-logo brand-logo--dark" alt="" aria-hidden="true" /><small>Treino funcional para 60+</small></div>
         <Controls theme={theme} onToggleTheme={() => setTheme(theme === 'light' ? 'dark' : 'light')} fontLevel={fontLevel} onFontChange={setFontLevel} />
       </header>
       <div className="row space">

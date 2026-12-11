@@ -50,7 +50,21 @@ input, select, textarea { font-family: inherit; font-size: calc(18px * var(--fon
 
 .topbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
 .brand { font-size: calc(26px * var(--font-scale)); font-weight: 800; color: var(--blue); letter-spacing: -0.5px; }
+.brand-logo { display: block; height: 56px; width: auto; max-width: 230px; }
+.brand-logo { background: transparent; }
+.brand-logo--dark { display: none; }
+html[data-theme='dark'] .brand-logo--light { display: none; }
+html[data-theme='dark'] .brand-logo--dark { display: block; }
 .brand small { display: block; font-size: calc(14px * var(--font-scale)); color: var(--muted); font-weight: 600; letter-spacing: 0; }
+
+/* Peças recortadas da colagem da marca — uma por tela, sem capa. */
+.brand-band { display: block; width: 100%; max-width: 640px; height: auto; margin: 16px auto; border-radius: 16px; border: 2px solid var(--border); }
+.brand-band--small { max-width: 460px; }
+.brand-band--420 { max-width: 420px; }
+.brand-band--560 { max-width: 560px; }
+.brand-seal { height: 58px; width: auto; border-radius: 12px; }
+.program-title { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.demo-box { border: 2px dashed var(--blue); border-radius: var(--radius); padding: 16px; margin-top: 18px; background: var(--surface); }
 .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .chip-btn {
   border: 2px solid var(--ink); background: var(--ink); color: var(--bg);
@@ -72,7 +86,6 @@ p { margin: 8px 0; }
 
 .card { background: var(--card); border: 2px solid var(--border); border-radius: var(--radius); padding: 18px; margin: 14px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
 .hero { background: var(--blue); color: #fff; border-radius: var(--radius); padding: 24px 20px; margin: 14px 0; }
-.hero-img { display: block; width: 100%; max-width: 560px; height: auto; margin: 18px auto 0; border-radius: 12px; background: #fff; }
 .hero h1 { color: #fff; margin-top: 0; }
 .hero p { color: #e8efff; }
 .hero .btn { background: #fff; color: var(--blue-dark); }

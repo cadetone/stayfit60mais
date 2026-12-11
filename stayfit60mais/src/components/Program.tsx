@@ -54,12 +54,32 @@ export default function Program({ db, user, onOpenLesson }: Props) {
   const weekStart = new Date(today)
   weekStart.setDate(today.getDate() - weekdayIndex(today))
 
+  const programBuilt = db.program.some((p) => p.lessonId)
+
   return (
     <div>
-      <h1>Seu programa de treino</h1>
+      <div className="program-title">
+        <h1 style={{ margin: 0 }}>Seu programa de treino</h1>
+        <img
+          src="/marca-60-movimento.webp"
+          className="brand-seal"
+          alt="60+ em movimento"
+          loading="lazy"
+          onError={(e) => { e.currentTarget.style.display = 'none' }}
+        />
+      </div>
       <p className="muted">
         Um roteiro semanal que se repete. Toque num dia do calendário para ver o treino dele.
       </p>
+      {!programBuilt && (
+        <img
+          src="/marca-movimente-se.webp"
+          className="brand-band brand-band--small"
+          alt="Movimente-se em qualquer lugar!"
+          loading="lazy"
+          onError={(e) => { e.currentTarget.style.display = 'none' }}
+        />
+      )}
       <SafetyWarning />
 
       <div className="card">

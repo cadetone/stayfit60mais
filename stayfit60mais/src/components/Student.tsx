@@ -73,12 +73,6 @@ export default function Student({ db, user, onComplete, onOpenProgram }: Props) 
       <div className="hero">
         <h1>Olá, {user.name.split(' ')[0]} 👋</h1>
         <p>Vamos treinar hoje? Escolha uma aula abaixo ou continue de onde parou.</p>
-        <img
-          src="/hero.svg"
-          className="hero-img"
-          alt="Ilustração de três pessoas com mais de 60 anos treinando em casa: uma sentada em uma cadeira, uma levantando halteres azuis e uma usando faixa elástica azul"
-          onError={(e) => { e.currentTarget.style.display = 'none' }}
-        />
       </div>
 
       <SafetyWarning />
@@ -107,6 +101,14 @@ export default function Student({ db, user, onComplete, onOpenProgram }: Props) 
           {weekMinutes} de {WEEKLY_GOAL_MIN} minutos nesta semana (segunda a domingo).
         </p>
       </div>
+
+      <img
+        src="/marca-mulher-halteres.webp"
+        className="brand-band brand-band--560"
+        alt="Senhora com mais de 60 anos treinando com halteres — Envelheça com saúde, através do movimento!"
+        loading="lazy"
+        onError={(e) => { e.currentTarget.style.display = 'none' }}
+      />
 
       <div className="card">
         <div className="row space">
@@ -174,6 +176,14 @@ export default function Student({ db, user, onComplete, onOpenProgram }: Props) 
       )}
 
       <Subscription db={db} />
+
+      <img
+        src="/marca-corpo-ativo.webp"
+        className="brand-band brand-band--small"
+        alt="Corpo ativo, mente forte, vida melhor!"
+        loading="lazy"
+        onError={(e) => { e.currentTarget.style.display = 'none' }}
+      />
     </div>
   )
 }
@@ -205,6 +215,13 @@ function LessonDetail({ lesson, done, onBack, onComplete }: { lesson: Lesson; do
         </button>
       )}
       {done && <p className="muted">Você já concluiu esta aula. Parabéns! 🎉</p>}
+      <img
+        src="/marca-treino-saude.webp"
+        className="brand-band brand-band--small"
+        alt="Treino Funcional, Aulas Online, Mais Saúde"
+        loading="lazy"
+        onError={(e) => { e.currentTarget.style.display = 'none' }}
+      />
     </div>
   )
 }
@@ -213,6 +230,13 @@ export function Subscription({ db }: { db: Db }) {
   const { monthlyPrice, quarterlyPrice, whatsapp } = db.settings
   return (
     <div className="card">
+      <img
+        src="/marca-bem-estar.webp"
+        className="brand-band brand-band--420"
+        alt="StayFit60+ — Seu bem-estar em primeiro lugar"
+        loading="lazy"
+        onError={(e) => { e.currentTarget.style.display = 'none' }}
+      />
       <h2 style={{ marginTop: 0 }}>Assinatura</h2>
       <p className="muted">Assine para liberar todas as aulas e o programa da semana.</p>
       <div className="plan-grid">

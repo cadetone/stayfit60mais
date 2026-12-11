@@ -85,18 +85,11 @@ export default function Auth({ db, onLogin, onRegister }: Props) {
   return (
     <div>
       <div className="hero">
-        <div className="brand" style={{ color: '#fff' }}>StayFit60+</div>
         <h1>Treino funcional em casa, no seu ritmo</h1>
         <p>
           Aulas em vídeo para pessoas com mais de 60 anos: força, equilíbrio,
           flexibilidade e mobilidade, com acompanhamento do professor.
         </p>
-        <img
-          src="/hero.svg"
-          className="hero-img"
-          alt="Ilustração de três pessoas com mais de 60 anos treinando em casa: uma sentada em uma cadeira, uma levantando halteres azuis e uma usando faixa elástica azul"
-          onError={(e) => { e.currentTarget.style.display = 'none' }}
-        />
       </div>
 
       <SafetyWarning />
@@ -193,7 +186,35 @@ export default function Auth({ db, onLogin, onRegister }: Props) {
         <p className="muted small" style={{ marginTop: 16 }}>
           Conta de demonstração: treino@treino.com / treino123 — vê só a tela de treino.
         </p>
+
+        <div className="demo-box">
+          <strong>Quer só conhecer o app?</strong>
+          <p className="muted small" style={{ margin: '6px 0 12px' }}>
+            Entre com a conta de demonstração de aluno e veja as aulas, o programa e os planos.
+          </p>
+          <button
+            type="button"
+            className="btn block"
+            onClick={() => {
+              const demo = db.users.find((u) => u.email.toLowerCase() === 'demo@stayfit60.com')
+              if (demo) onLogin(demo)
+            }}
+          >
+            Entrar na demonstração
+          </button>
+          <p className="muted small" style={{ margin: '10px 0 0', textAlign: 'center' }}>
+            demo@stayfit60.com / demo123
+          </p>
+        </div>
       </div>
+
+      <img
+        src="/marca-casal.webp"
+        className="brand-band"
+        alt="Casal com mais de 60 anos treinando em casa — Treino funcional online para você se manter ativo, saudável e feliz!"
+        loading="lazy"
+        onError={(e) => { e.currentTarget.style.display = 'none' }}
+      />
     </div>
   )
 }
